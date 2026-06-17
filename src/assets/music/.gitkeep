@@ -1,0 +1,3 @@
+# Audio files directory
+# Music is synthesized in real-time using the Web Audio API (audioSynth.ts).
+# No static mp3 files are needed - synthesis happens client-side.
